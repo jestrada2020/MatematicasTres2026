@@ -1,7 +1,7 @@
 --- 
 title: "Curso de Matemáticas Tres UCES"
 author: "Carlos Andrés Escobar Guerra - Juan Alberto Arias Quiceno - John Jairo Estrada Alvarez"
-date: "2026-04-29"
+date: "2026-04-30"
 knit: bookdown::render_book
 site: bookdown::bookdown_site
 output:
