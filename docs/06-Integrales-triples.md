@@ -18,7 +18,7 @@
 ## Definición integral triple
 
 
-::: {.definition #unnamed-chunk-1}
+::: {.definition #integrales-triples-1}
 Si $f$  es continua sobre una región sólida acotada $Q$  del espacio $XYZ$, entonces la integral tripe de f sobre $Q$ se define como:
 
 $$
@@ -37,7 +37,7 @@ $$
 <br></br>
 
 
-::: {.theorem #unnamed-chunk-2}
+::: {.theorem #integrales-triples-2}
 Sea $f$ continua en una región sólida definida por $Q$
 $$
 Q=\left\{ \begin{array}{lcc}
@@ -63,7 +63,7 @@ $$
 ## Ejercicio integral triple
 
 
-::: {.exercise #unnamed-chunk-3}
+::: {.exercise #integrales-triples-3}
 Evaluar la integral iterada triple
   
 $$
@@ -100,7 +100,7 @@ Puede también ver la respuesta de este ejercicio en [@larson1999calculo] pág $
 ## Ejercicio integral triple
 
 
-::: {.exercise #unnamed-chunk-4}
+::: {.exercise #integrales-triples-4}
 Hallar el volumen del elipsoide dado por $4x^2+4y^2+z^2=16$
 
 $$
@@ -162,7 +162,7 @@ Esta es una aplicación para calular una integral triple con limites variables y
 
 ## Ejercicio integral triple
 
-::: {.exercise #unnamed-chunk-5}
+::: {.exercise #integrales-triples-5}
 Obtener la gráfica del sólido generado en el primer octante, por la intersección de las superficies en el espacio $XYZ$:
 
 \begin{equation}
@@ -200,7 +200,7 @@ Esta es una aplicación para generar un sólido límitado por varias superficies
 
 ## Ejercicio integral triple
 
-::: {.exercise #unnamed-chunk-6}
+::: {.exercise #integrales-triples-6}
 Obtener la gráfica del sólido generado a partir de la intersección de las superficies en el espacio $XYZ$:
 
 \begin{equation}
@@ -239,7 +239,7 @@ Esta es una aplicación para generar un sólido límitado por varias superficies
 
 ## Ejercicio integral triple
 
-::: {.exercise #unnamed-chunk-7}
+::: {.exercise #integrales-triples-7}
 Determine el volumen del segmento oblicuo de paraboloide acotado por el paraboloide $z=x^2+y^2$ y el plano $z=y+2$ en el espacio $XYZ$:
 
  [Tomado de [@larson2006calculo] pág $872$]

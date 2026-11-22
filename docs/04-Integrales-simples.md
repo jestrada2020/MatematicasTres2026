@@ -29,7 +29,7 @@ El cálculo integral  se base en el concepto de la integral. La definición de i
 
 <br></br>
 
-::: {.definition #unnamed-chunk-1}
+::: {.definition #integrales-simples-1}
 Una antiderivada o primitiva de una función $f$ es una función $F$ tal que
 
 $$
@@ -41,7 +41,7 @@ siempre y cuando la función $f(x)$ esté bien definida.
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-2}
+::: {.theorem #integrales-simples-2}
 Si $F'(x)=f(x)$ en cada punto del intervalo abierto $I$, entonces cada primitiva $G$ de $f$ en $I$ tiene la forma
 
 $$
@@ -105,6 +105,7 @@ $$
 
 Esta es una aplicación para obtener la antiderivada de $f(x)$, el Autor:John Jairo Estrada (https://www.geogebra.org/classic/b67q6hkq) la elaboro usando geogebra.
 
+```{=html}
 <div align="center">
 <meta name=viewport content="width=device-width,initial-scale=1">
 <meta charset="utf-8"/>
@@ -124,6 +125,7 @@ Esta es una aplicación para obtener la antiderivada de $f(x)$, el Autor:John Ja
       });
 </script>
 </div>
+```
 
 <br></br>
 
@@ -141,7 +143,7 @@ Esta es una aplicación para obtener la antiderivada de $f(x)$, el Autor:John Ja
 
 ## Ejemplo1 de antiderivada
 
-::: {.example #unnamed-chunk-3}
+::: {.example #integrales-simples-3}
 Determinar
 
 $$
@@ -170,7 +172,7 @@ $$
 
 ## Ejemplo2 de antiderivada
 
-::: {.example #unnamed-chunk-5}
+::: {.example #integrales-simples-5}
 Determinar
 
 $$
@@ -197,7 +199,7 @@ $$
 
 ## Teorema fundamental del cálculo, caso Uno
 
-::: {.theorem #unnamed-chunk-7}
+::: {.theorem #integrales-simples-7}
 
 Si $f$ es continua en $[a,b]$, entonces la función $g$ definida por
 
@@ -218,7 +220,7 @@ tomada de [@stewart2020single] pág $381$]
 
 <br></br>
 
-::: {.example #unnamed-chunk-8}
+::: {.example #integrales-simples-8}
 Encuentre
 
 $$
@@ -251,7 +253,7 @@ tomada de [@stewart2020single] pág 384
 
 ## Teorema fundamental del cálculo, caso Dos
 
-::: {.theorem #unnamed-chunk-9}
+::: {.theorem #integrales-simples-9}
 Si $f$ es continua en $[a,b]$, entonces
 
 $$
@@ -311,7 +313,7 @@ $$
 ### Ejemplo1 por sustitución
 
 
-::: {.example #unnamed-chunk-10}
+::: {.example #integrales-simples-10}
 Encuentre 
 
 $$
@@ -353,7 +355,7 @@ Respuesta en la variable $x$:
 ### Ejemplo2 por sustitución
 
 
-::: {.example #unnamed-chunk-11}
+::: {.example #integrales-simples-11}
 Encuentre 
 
 $$
@@ -393,7 +395,7 @@ Respuesta en la variable $x$:
 ### Ejemplo3 por sustitución
 
 
-::: {.example #unnamed-chunk-12}
+::: {.example #integrales-simples-12}
 Encuentre 
 
 $$
@@ -432,7 +434,7 @@ Respuesta en la variable $x$:
 
 
 
-::: {.example #unnamed-chunk-13}
+::: {.example #integrales-simples-13}
 Encuentre 
 
 $$
@@ -500,7 +502,7 @@ $$
 
 
 
-::: {.example #unnamed-chunk-14}
+::: {.example #integrales-simples-14}
 Encuentre 
 
 $$
@@ -543,7 +545,7 @@ Respuesta:
 
 
 
-::: {.example #unnamed-chunk-15}
+::: {.example #integrales-simples-15}
 Encuentre 
 
 $$
@@ -596,7 +598,7 @@ Respuesta:
 
 
 
-::: {.example #unnamed-chunk-16}
+::: {.example #integrales-simples-16}
 Encuentre 
 
 $$
@@ -646,7 +648,7 @@ Respuesta:
 ### Ejemplo4 por partes
 
 
-::: {.example #unnamed-chunk-17}
+::: {.example #integrales-simples-17}
 Encuentre 
 
 $$
@@ -686,7 +688,7 @@ Respuesta:
 ### Ejemplo5 por partes
 
 
-::: {.example #unnamed-chunk-18}
+::: {.example #integrales-simples-18}
 Encuentre 
 
 $$
@@ -730,7 +732,7 @@ Respuesta:
 
 ### Ejemplo6 por partes
 
-::: {.example #unnamed-chunk-19}
+::: {.example #integrales-simples-19}
 Encuentre 
 
 $$
@@ -784,7 +786,7 @@ Respuesta:
 
 ### Ejemplo1
 
-::: {.example #unnamed-chunk-20}
+::: {.example #integrales-simples-20}
 Determine
 
 $$
@@ -855,7 +857,7 @@ Respuesta:
 
 ### Ejemplo2
 
-::: {.example #unnamed-chunk-21}
+::: {.example #integrales-simples-21}
 Determine
 
 $$
@@ -933,7 +935,7 @@ Del triángulo rectángulo es claro que  $csc(\theta)=\dfrac{\sqrt{x^2+4}}{x}$, 
 
 ### Ejemplo3
 
-::: {.example #unnamed-chunk-22}
+::: {.example #integrales-simples-22}
 Determine
 
 $$
@@ -991,7 +993,7 @@ Respuesta en la variable $x$:
 
 ## Integación por fracciones parciales
 
-::: {.definition #unnamed-chunk-23}
+::: {.definition #integrales-simples-23}
 Una fracción racional se dice fracción propia, si y sólo si el grado del numerador es menor que el grado del denominador, donde tanto el numerador como el denominador no tienen factores comunes.
 
 $$
@@ -1017,7 +1019,7 @@ $$
 
 ### Ejemplo1
 
-::: {.example #unnamed-chunk-24}
+::: {.example #integrales-simples-24}
 Determinar
   
 $$
@@ -1067,7 +1069,7 @@ f(x)=\dfrac{P(x)}{Q(x)}=\dfrac{A_1}{a_1x+b_1}+\dfrac{A_2}{a_2x+b_2}+...+\dfrac{A
 \]
 
 
-::: {.example #unnamed-chunk-25}
+::: {.example #integrales-simples-25}
 Determine
 
 $$
@@ -1165,7 +1167,7 @@ Entonces por teorema de facciones parciales existen constantes $A_1,A_2,...,A_r$
 
 
 
-::: {.example #unnamed-chunk-26}
+::: {.example #integrales-simples-26}
 Determinar
 
 \[
@@ -1262,7 +1264,7 @@ Por lo tanto
 Una expresión cuadrática de la forma $ax^2+bx+c$ se dice irreducible en el conjunto de los número reales, si $D=b^2-4ac<0$
 
 
-::: {.example #unnamed-chunk-27}
+::: {.example #integrales-simples-27}
 Determinar
 
 \[
@@ -1347,7 +1349,7 @@ Si $Q(x)$ tiene un factor cuadrático que tiene multiplicidad $r$ $(ax^2+bx+c)^r
 \]
 
 
-::: {.example #unnamed-chunk-28}
+::: {.example #integrales-simples-28}
 Determinar
 
 \[
@@ -1456,7 +1458,7 @@ cos(x)=\dfrac{1-t^2}{1+t^2}; & sen(x)=\dfrac{2t}{1+t^2}\\
 
 ### Ejemplo1(Karl)
 
-::: {.example #unnamed-chunk-29}
+::: {.example #integrales-simples-29}
 Determinar
 
 \[
@@ -1565,7 +1567,7 @@ La respuesta en $x$ es:
 ## Integral definida
 
 
-::: {.definition #unnamed-chunk-30}
+::: {.definition #integrales-simples-30}
 Si $f$ es una función continua definida para $a \leq x \leq b$, divida el intervalo $[a,b]$ en $n$ subintervalos de igual ancho $\bigtriangleup{x}=(b-a)/n$. Haga que $x_0(=a),x_1,x_2,...,x_n(=b)$ sean los puntos extremos de estos subintervalos y elija $x_{1}^{*},x_{2}^{*},...,x_{n}^{*}$ como los puntos muestra en estos subintervalos, de modo que $x_{i}^{*}$ se encuentre en el i-ésimo subintervalo $[x_{i-1},x_{i}]$. Entonces la integral definida de $f$, desde $a$ hasta $b$, es
 
 $$
@@ -1604,7 +1606,7 @@ Esta es una aplicación para generar el área bajo una curva usando sumas de Rie
 <br></br>
 
 
-::: {.definition #unnamed-chunk-31}
+::: {.definition #integrales-simples-31}
 Sea $f(x)$ una función definida en un intervalo cerrado $[a,b]$. Dicimos que un número $J$ es la integral definida de $f$ en $[a,b]$ y que $J$ es el límite de las sumas de Riemann $\sum_{k=1}^{n}f(c_{k})\bigtriangleup{x_k}$ si se satisface la siguiente condición:
   
 Dado cualquier número $\epsilon >0$ existe un número correspondiente $\delta >0$, tal que para toda partición $P=\{x_0,x_1,...,x_n\}$ de $[a,b]$ con $\left \| P \right \|<\delta$ y cualquier elección de $c_k$ en $[x_{k-1},x_k]$, tenemos
@@ -1622,7 +1624,7 @@ tomada de [@thomas2003thomas] pág 366
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-32}
+::: {.theorem #integrales-simples-32}
 Si $f$ es continua en $[a,b]$, o si $f$ tiene únicamente un número finito de saltos discontinuos, entonces $f$ es integrable en $[a,b]$; es decir, la integral definida
 
 $$
@@ -1712,7 +1714,7 @@ donde $\bigtriangleup{x}=\dfrac{b-a}{n} \qquad \text{ y } \qquad x_{i}=a+i\bigtr
 
 ### Ejemplo evaluación por sumatoria
 
-::: {.example #unnamed-chunk-33}
+::: {.example #integrales-simples-33}
 Determinar la integral definida 
 
 \[
@@ -1780,7 +1782,7 @@ $$
 
 ## Integrales impropias tipo 1
 
-::: {.definition #unnamed-chunk-34}
+::: {.definition #integrales-simples-34}
 
 (a) Si existe
 
@@ -1838,7 +1840,7 @@ Tomada de [@stewart2020calculus] pág $429$
 
 ### Ejemplo1 integral impropia tipo Uno
 
-::: {.example #unnamed-chunk-35}
+::: {.example #integrales-simples-35}
 Evalúe la integral
 $$
 \displaystyle\int_{-\infty}^{\infty}{\dfrac{1}{1+x^2}dx}
@@ -1887,7 +1889,7 @@ $$
 
 ### Ejemplo2 integral impropia tipo Uno
 
-::: {.example #unnamed-chunk-36}
+::: {.example #integrales-simples-36}
 Evalúe para que valores de $p$ la integral converge y en que valores de $p$ diverge
 $$
 \displaystyle\int_{1}^{\infty}{\dfrac{1}{x^p}dx}
@@ -1924,7 +1926,7 @@ Supongamos que $p\neq 1$. Entonces
 
 ### Ejemplo3 integral impropia tipo Uno
 
-::: {.example #unnamed-chunk-37}
+::: {.example #integrales-simples-37}
 Evalúe la integral
 $$
 \displaystyle\int_{0}^{\infty}{\dfrac{8a^2dx}{x^2+4a^2}}
@@ -1951,7 +1953,7 @@ $$
 
 ### Ejemplo4 integral impropia tipo Uno
 
-::: {.example #unnamed-chunk-38}
+::: {.example #integrales-simples-38}
 Evalúe la integral $(p=1)$.
 $$
 \displaystyle\int_{1}^{\infty}{\dfrac{1dx}{x}}
@@ -1987,7 +1989,7 @@ No existe el límite de $ln|t|$ cuando $t$ aumenta sin límite. Entonces se conc
 </div>
 
 
-::: {.definition #unnamed-chunk-39}
+::: {.definition #integrales-simples-39}
 
 (a.) Si $f$ es continua en $[a,b)$ y discontinua en $x=b$, entonces
 
@@ -2024,7 +2026,7 @@ Tomada de [@stewart2020calculus] pág $432$
 
 ### Ejemplo1 Integral impropia tipo 2 caso (b)
 
-::: {.example #unnamed-chunk-40}
+::: {.example #integrales-simples-40}
 Evalúe la integral
 
 $$
@@ -2060,7 +2062,7 @@ Es bueno resaltar que $f(x)=1/\sqrt{x-2}$ tiene una asíntota en $x=2$. Es decir
 
 ### Ejemplo2 Integral impropia tipo 2 caso (a)
 
-::: {.example #unnamed-chunk-41}
+::: {.example #integrales-simples-41}
 Evalúe la integral
 
 $$
@@ -2090,7 +2092,7 @@ Es bueno resaltar que $f(x)=1/\sqrt{1-x^2}$ tiene una asíntota en $x=1$. Es dec
 
 ### Ejemplo3 Integral impropia tipo 2 caso (c)
 
-::: {.example #unnamed-chunk-42}
+::: {.example #integrales-simples-42}
 Evalúe la integral
 
 $$
@@ -2137,7 +2139,7 @@ Es divergente y no es necesario evaluar la inegral $\displaystyle\int_{1}^{3}{\d
 </div>
 
 
-::: {.theorem #unnamed-chunk-43}
+::: {.theorem #integrales-simples-43}
 Supongamos que $f$ y $g$ son funciones continuas  con la propiedad de que $f(x) \geq g(x) \geq 0$ para $x \geq a$.
 
 (a.) Si 
@@ -2180,7 +2182,7 @@ es divergente.
 </div>
 
 
-::: {.example #unnamed-chunk-44}
+::: {.example #integrales-simples-44}
 Mostrar que la integral impropia 
 
 $$

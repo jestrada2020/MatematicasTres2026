@@ -35,7 +35,7 @@
 ## Punto frontera y punto interior en el plano
 
 
-::: {.definition #unnamed-chunk-2}
+::: {.definition #introduccion-2}
 Un punto $(x_0,y_0)$ en una región (conjunto) $R$ del plano $XY$ es un punto interior de $R$ si es el centro de un disco de radio positivo que está completamente dentro de $R$. Un punto $(x_0,y_0)$ es un punto frontera de $R$ si cada disco con centro en $(x_0,y_0)$ contiene puntos que están fuera de $R$ y puntos que están en $R$. (El punto frontera no tiene que pertenecer a $R$).
 
 Los puntos interiores de una región conforman (como conjunto) el interior de la región. Los puntos frontera de una región conforman su frontera. Una región es abierta si consta sólo de puntos interiores. Una región es cerrada si contiene todos sus puntos frontera.
@@ -53,7 +53,7 @@ tomada de [@thomas2003thomas] pág $967$
 </div>
 
 
-::: {.definition #unnamed-chunk-3}
+::: {.definition #introduccion-3}
 Una región en el plano está acotada si está dentro de un disco de radio fijo. Una región es no acotada si no tiene fronteras.
 
 tomada de [@thomas2003thomas] pág $967$
@@ -74,7 +74,7 @@ tomada de [@thomas2003thomas] pág $967$
 </div>
 
 
-::: {.definition #unnamed-chunk-4}
+::: {.definition #introduccion-4}
 Sea $D$ un conjunto de pares ordenados donde cada par ordenado esta compuesto de números reales. Si a cada par ordenado $(x,y)$ en $D$ le corresponde un único real $f(x,y)$, entonces se dice que $f$  es una **función** de $x$ y $y$. El conjunto $D$ es el dominio de $f$, y el correspondiente conjunto de valores $f(x,y)$ es el **rango** de $f$  [Tomado de [@larson2006calculo] pág $886$]
 :::
 
@@ -88,7 +88,7 @@ $$
 
 
 
-::: {.example #unnamed-chunk-5}
+::: {.example #introduccion-5}
 Describa el dominio de la función
 
 $$
@@ -123,7 +123,7 @@ Como $f$ esta definidad sólo cuando $y-x^2 \geq 0$, el dominio es la región ce
 </div>
 
 
-::: {.definition #unnamed-chunk-7}
+::: {.definition #introduccion-7}
 Un punto $(x_0,y_0,z_0)$ en una región (conjunto) $R$ del espacio $XYZ$ es un punto interior de $R$ si es el centro de una bola sólida de radio positivo que está completamente dentro de $R$. Un punto $(x_0,y_0,z_0)$ es un punto frontera de $R$ si toda esfera con centro en $(x_0,y_0,z_0)$ contiene puntos que están fuera de $R$ y puntos que están en $R$. (El punto frontera no tiene que pertenecer a $R$).
 
 Los puntos interiores de una región conforman (como conjunto) el interior de la región. Los puntos frontera de una región conforman su frontera. Una región es abierta si consta sólo de puntos interiores. Una región es cerrada si contiene todos sus puntos frontera.
@@ -137,7 +137,7 @@ tomada de [@thomas2003thomas] pág $970$
 
 
 
-::: {.definition #unnamed-chunk-8}
+::: {.definition #introduccion-8}
 La traza de una superficie en cualquier plano es la curva formada por la intersección de la superficie con el plano correspondiente.
 :::
 
@@ -168,7 +168,7 @@ La traza de una superficie en cualquier plano es la curva formada por la interse
 <br></br>
 
 
-::: {.definition #unnamed-chunk-9}
+::: {.definition #introduccion-9}
 El conjunto de puntos $(x,y,z)$ en el espacio donde una función de tres variables independientes tiene un valor constante $f(x,y,z)=c$, es una superficie de nivel de $f$
   
 NOTA: También se puede definir como la proyección perpendicular de una traza en uno de los planos coordenados del espacio $XYZ$.

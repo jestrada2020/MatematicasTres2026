@@ -27,7 +27,7 @@
 
 <br></br>
 
-::: {.definition #unnamed-chunk-1}
+::: {.definition #metodos-maximosyminimos-1}
 
 Sea $f(x,y)$ definida en una región $D$ que contiene al punto $(a,b)$. Entonces
 
@@ -50,7 +50,7 @@ Sea $f(x,y)$ definida en una región $D$ que contiene al punto $(a,b)$. Entonces
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-2}
+::: {.theorem #metodos-maximosyminimos-2}
 Si $f(x,y)$ tiene un valor máximo o mínimo local en un punto interior $(a,b)$ de su dominio, y si las primeras derivadas parciales existen en el punto, entonces
 
 $$
@@ -65,7 +65,7 @@ $$
 <br></br>
 
 
-::: {.definition #unnamed-chunk-3}
+::: {.definition #metodos-maximosyminimos-3}
 Un punto interior del dominio de una función $f(x,y)$ donde $f_x$ y $f_y$ se anulan, o bien donde alguna de estas derivadas no existen, es un punto crítico de $f$
 
 
@@ -76,7 +76,7 @@ tomada de [@thomas2003thomas] pág $1029$
 
 
 
-::: {.definition #unnamed-chunk-4}
+::: {.definition #metodos-maximosyminimos-4}
 Una función diferenciable $f(x,y)$ tiene un punto silla en un punto crítico $(a,b)$ si en cada disco abierto con centro en $(a,b)$ existen punto del dominio $(x,y)$ donde $f(x,y)>f(a,b)$, y puntos del dominio $(x,y)$ donde $f(x,y)<f(a,b)$. El punto correspondiente $(a,b,f(a,b))$ sobre la superficie $z=f(x,y)$ se conoce como punto silla de la superficie. 
 
 
@@ -85,7 +85,7 @@ tomada de [@thomas2003thomas] pág $1029$
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-5}
+::: {.theorem #metodos-maximosyminimos-5}
 
 Suponga que $f(x,y)$ y sus primeras y segundas derivadas parciales son continuas en un disco con centro en $(a,b)$ y que $f_{x}(a,b)=f_{y}(a,b)=0$. Entonces
 
@@ -109,6 +109,7 @@ Suponga que $f(x,y)$ y sus primeras y segundas derivadas parciales son continuas
 
 Esta es una aplicación para obtener el valor de el Hessiano en un punto $(a,b)$ de una función $f(x,y)$, el Autor:John Jairo Estrada (https://www.geogebra.org/classic/ebw5zjfr) la elaboro usando geogebra.
 
+```{=html}
 <div align="center">
 <meta name=viewport content="width=device-width,initial-scale=1">
 <meta charset="utf-8"/>
@@ -128,6 +129,7 @@ Esta es una aplicación para obtener el valor de el Hessiano en un punto $(a,b)$
       });
 </script>
 </div>
+```
 
 
 <br></br>
@@ -143,7 +145,7 @@ Esta es una aplicación para obtener el valor de el Hessiano en un punto $(a,b)$
 ## Método de los multiplicadore de Lagrange para determinar máximos o mínimos
 
 
-::: {.theorem #unnamed-chunk-6}
+::: {.theorem #metodos-maximosyminimos-6}
 Sean $f$ y $g$ funciones con primeras derivadas parciales continuas, y tales que $f$ tiene un extremo en un punto $(x_0,y_0)$ sobre la curva suave de restricción $g(x,y)=c$. Si $\nabla{g(x_0,y_0)} \neq 0$, entonces existe un número real $\lambda$ tal que
 
 $$
@@ -183,7 +185,7 @@ Tomada de [@larson2006calculo] pág $971$
 
 <br></br>
 
-::: {.example #unnamed-chunk-7}
+::: {.example #metodos-maximosyminimos-7}
 Hallar el valor máximo de $f(x,y)=4xy$ donde $x>0$ y $y>0$, sujeto a la restricción $x^2/9+y^2/16=1$
 :::
 
@@ -241,7 +243,7 @@ Esta solución puede verse en [@larson2006calculo] pág $973$
 
 <br></br>
 
-::: {.example #unnamed-chunk-8}
+::: {.example #metodos-maximosyminimos-8}
 Sea $T(x,y,z)=20+2x+2y+z^2$ la temperatura en cada punto en una esfera $x^2+y^2+z^2=11$. Hallar las temperaturas extremas en la curva formada por la intersección del plano $x+y+z=3$ y la esfera.
 :::
 

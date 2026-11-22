@@ -55,7 +55,7 @@
 
 ## Definición para una Ecuación Diferencial
 
-::: {.definition #unnamed-chunk-1}
+::: {.definition #metodos-edo-1}
 Es una ecuación que contiene una función desconocida $y$ y algunas de sus derivadas.
 Un ejemplo de ecuación diferencial es el modelado matemático que con frecuencia toma está forma. Esto no es sorprendente, porque en los problemas del mundo real, es común observar que ocurran cambios y se desea predecir el comportamiento futuro con respecto a como cambian los valores actuales.
 
@@ -172,7 +172,7 @@ $$
 ## Método para separar variables
 
 
-::: {.definition #unnamed-chunk-2}
+::: {.definition #metodos-edo-2}
 Una ecuación diferencial de la forma:
 
 \[
@@ -196,7 +196,7 @@ Además
 
 ### Ejemplo1 Ec Diferencial separable
 
-::: {.example #unnamed-chunk-3}
+::: {.example #metodos-edo-3}
 Resuelva la ecuación diferencial
 
 \[
@@ -275,7 +275,7 @@ x^3+8 & = y^3\\
 
 ## Ec Diferencial lineal
 
-::: {.definition #unnamed-chunk-4}
+::: {.definition #metodos-edo-4}
 Una ecuación diferencial se dice lineal si tiene la forma:
   
 \[
@@ -302,7 +302,7 @@ F \ \text{ se conoce como factor de integración. }
 
 ### Ejemplo1 Ec Dif lineal
 
-::: {.example #unnamed-chunk-5}
+::: {.example #metodos-edo-5}
 Considere una población $P=P(t)$ con rapidez de nacimiento y de mortalidad constante $\alpha$ y $\beta$, respectivamente y una relación $m$ de migración constante, donde $\alpha$, $\beta$, y $m$ son constantes positivas. Considere que $\alpha > \beta$. En tal caso la relación de cambio de la población en el tiempo $t$ se representa mediante la ecuación diferencial lineal:
 \[
 \dfrac{dP}{dt}=kP-m \qquad \text{donde } \qquad k=\alpha-\beta  
@@ -341,7 +341,7 @@ P_0-\dfrac{m}{k} & = C
 
 ### Ejemplo2 Ec Dif lineal
 
-::: {.example #unnamed-chunk-6}
+::: {.example #metodos-edo-6}
 Sea $P(t)$ el nivel de desempeño de alguien que aprende una habilidad como función de tiempo de capacitación $t$. La gráfica de $P$ se llama curva de aprendizaje. Resolver la ecuación diferencial lineal
   
 \[
@@ -418,7 +418,7 @@ P(t)= &  M+C_1 \qquad \text{Presentación de la solución en forma explícita}\\
 ## Definición de transformada
 
 
-::: {.theorem #unnamed-chunk-7}
+::: {.theorem #metodos-edo-7}
 Sea $f$ una función definida para $t \geq 0$. Entonces se dice que la integral
 
 $$
@@ -442,7 +442,7 @@ $$
 
 ### Ejemplo1 Transformada
 
-::: {.example #unnamed-chunk-8}
+::: {.example #metodos-edo-8}
 Obtener 
 
 $$
@@ -479,7 +479,7 @@ Ya que $e^{-st} \to 0$ conforme $t \to \infty$ para $s>0$.
 
 ### Ejemplo2 Transformada
 
-::: {.example #unnamed-chunk-9}
+::: {.example #metodos-edo-9}
 Obtener 
 
 $$
@@ -517,7 +517,7 @@ Ya que $\displaystyle\lim_{t \to \infty}{te^{-st}}=0$, para $s>0$.
 
 ### Ejemplo3 Transformada
 
-::: {.example #unnamed-chunk-10}
+::: {.example #metodos-edo-10}
 Obtener 
 
 $$

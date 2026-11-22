@@ -19,7 +19,7 @@
 
 ## Definición derivada parcial
 
-::: {.definition #unnamed-chunk-1}
+::: {.definition #metodos-derivacion-1}
 Si $z=f(x,y)$, las primeras derivadas parciales de $f$ con respecto a $x$ y $y$ son las funciones $f_x$ y $f_y$ definidas por:
   
 $$
@@ -37,7 +37,7 @@ Siempre y cuando el límite exista.
 ## Ejercicio derivada parcial con respecto a $x$
 
 
-::: {.exercise #unnamed-chunk-2}
+::: {.exercise #metodos-derivacion-2}
 Sea 
 $$
 f(x,y)=5x-4x^3y^2-4sen(x)
@@ -62,7 +62,7 @@ Puede también ver la respuesta de este ejercicio en [@larson1999calculo] pág $
 ## Ejercicio derivada parcial con respecto a $y$
 
 
-::: {.exercise #unnamed-chunk-3}
+::: {.exercise #metodos-derivacion-3}
 Sea 
 $$
 f(x,y)=5x-4x^3y^2-4sen(x)
@@ -127,7 +127,7 @@ $$
 ## Ejercicio Pendiente de una superficie
 
 
-::: {.exercise #unnamed-chunk-4}
+::: {.exercise #metodos-derivacion-4}
 Sea 
 $$
 f(x,y)=-\dfrac{x^2}{2}-y^2+\dfrac{25}{8}
@@ -170,6 +170,7 @@ Puede también ver la respuesta de este ejercicio en [@larson1999calculo] pág $
 Esta es una aplicación para generar derivadas parciales en un punto del plano $XY$, el Autor:John Jairo Estrada (https://www.geogebra.org/classic/vevfbdws) la elaboro usando geogebra.
 
 
+```{=html}
 <div align='center'>
 <meta name=viewport content="width=device-width,initial-scale=1">
 <meta charset="utf-8"/>
@@ -189,13 +190,14 @@ Esta es una aplicación para generar derivadas parciales en un punto del plano $
       });
 </script>
 </div>
+```
 
 <br></br>
 
 
 
 
-::: {.theorem #unnamed-chunk-5}
+::: {.theorem #metodos-derivacion-5}
 Suponga que las primeras derivadas parciales de $f(x,y)$ están definidas en una región abierta $D$ que contiene el punto $(x_0,y_0)$ y que $f_x$ y $f_y$ son continuas en $(x_0,y_0)$. Entonces el cambio
 
 $$
@@ -212,7 +214,7 @@ donde cada ${\epsilon}_1$,${\epsilon}_2 \to 0$, cuando $\bigtriangleup{x}$, ${\b
 
 <br></br>
 
-::: {.definition #unnamed-chunk-6}
+::: {.definition #metodos-derivacion-6}
 Una función $z=f(x,y)$ es diferenciable en $(x_0,y_0)$ si $f_{x}(x_0,y_0)$ y $f_{y}(x_0,y_0)$ existen y $\bigtriangleup{z}$ satisface una ecuación de la forma
 
 $$
@@ -226,14 +228,14 @@ donde cada ${\epsilon}_1$,${\epsilon}_2 \to 0$, cuando $\bigtriangleup{x}$, ${\b
 
 
 <br></br>
-::: {.corollary #unnamed-chunk-7}
+::: {.corollary #metodos-derivacion-7}
 Si las derivadas parciales de primer orden de una funcón $f$ en las variables $x$ y $y$ son continuas en toda una región abierta $D$, entonces $f$ es diferenciable en cada punto de $D$.
 :::
 
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-8}
+::: {.theorem #metodos-derivacion-8}
 Si una función $f(x,y)$ es diferenciable en $(x_0,y_0)$, entonces $f$ es continua en $(x_0,y_0)$.
 :::
 
@@ -260,7 +262,7 @@ $$
 ## Ejercicio derivadas parciales de orden superior
 
 
-::: {.exercise #unnamed-chunk-9}
+::: {.exercise #metodos-derivacion-9}
 Sea 
 $$
 f(x,y)=3xy^2-2y+5x^2y^2
@@ -295,6 +297,7 @@ Puede también ver la respuesta de este ejercicio en [@larson1999calculo] pág $
 Esta es una aplicación para generar derivadas parciales de segundo orden en un punto del plano $XY$, el Autor:John Jairo Estrada (https://www.geogebra.org/classic/derwhqkk) la elaboro usando geogebra.
 
 
+```{=html}
 <div align='center'>
 <meta name=viewport content="width=device-width,initial-scale=1">
 <meta charset="utf-8"/>
@@ -314,11 +317,12 @@ Esta es una aplicación para generar derivadas parciales de segundo orden en un 
       });
 </script>
 </div>
+```
 
 <br></br>
 
 
-::: {.theorem #unnamed-chunk-10}
+::: {.theorem #metodos-derivacion-10}
 Si $f$  es una función de $x$ y $y$ tal que $f_{xy}$ y $f_{yx}$ son continuas en un disco abierto $D$, entonces, para toda pareja $()x,y$ en $D$,
 
 $$
@@ -345,7 +349,7 @@ $$
 
 
 
-::: {.theorem #unnamed-chunk-11}
+::: {.theorem #metodos-derivacion-11}
 Sea $w=f(x,y)$, donde $f$  es una función derivable de $x$ y $y$. Si $x=g(t)$ y $y=h(t)$, donde $g$ y $h$ son funciones derivables en $t$, entonces $w$ es una función diferenciable de $t$, y 
 
 $$
@@ -380,7 +384,7 @@ $$
 </div>
 
 
-::: {.theorem #unnamed-chunk-12}
+::: {.theorem #metodos-derivacion-12}
 Sea $w=f(x,y)$, donde $f$  es una función derivable de $x$ y $y$. Si $x=g(s,t)$ y $y=h(s,t)$, donde $g$ y $h$ son funciones tales que las derivadas parciales de primer orden con respecto a $s$ y $t$ existen, entonces $\partial{w}/\partial{s}$,$\partial{w}/\partial{t}$ existen y estan dadas por: 
 
 $$
@@ -426,6 +430,7 @@ $$
 Esta es una aplicación para evaluar en un punto $(a,b)$ en la regla de la cadena con dos variables independientes, el Autor:John Jairo Estrada (https://www.geogebra.org/classic/qr3hhmx4) la elaboro usando geogebra.
 
 
+```{=html}
 <div align='center'>
 <meta name=viewport content="width=device-width,initial-scale=1">
 <meta charset="utf-8"/>
@@ -445,13 +450,14 @@ Esta es una aplicación para evaluar en un punto $(a,b)$ en la regla de la caden
       });
 </script>
 </div>
+```
 
 
 <br></br>
 
 ## Derivación parcial implícita
 
-::: {.theorem #unnamed-chunk-13}
+::: {.theorem #metodos-derivacion-13}
 Si la ecuación $F(x,y)=0$ define a $y$ implícitamente como función de $x$, entonces
 
 $$
@@ -479,7 +485,7 @@ $$
 </div>
 
 
-::: {.definition #unnamed-chunk-14}
+::: {.definition #metodos-derivacion-14}
 Sea $f$ una función de dos variables $x$ y $y$, y sea $u=cos(\theta)i+sen(\theta)j$ un vector unitario. Entonces la derivada direccional de f en la dirección del vector u, que se denota $D_{u}f$ es
 
 $$
@@ -492,7 +498,7 @@ siempre que este límite exista.
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-15}
+::: {.theorem #metodos-derivacion-15}
 Si $f$ es una función diferenciable de $x$ y $y$, entonces la derivada direcional de $f$ con la dirección del vector unitrario $u=cos(\theta)i+sen(\theta)j$ es
 
 $$
@@ -516,7 +522,7 @@ $$
 
 
 
-::: {.definition #unnamed-chunk-16}
+::: {.definition #metodos-derivacion-16}
 Sea $z=f(x,y)$ una función de $x$ y $y$, tal que $f_{x}$ y $f_{y}$ existen. Entonces el gradiente de $f$, denotado por $\nabla{f(x,y)}$ es el vector:
   
 $$

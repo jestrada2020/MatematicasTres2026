@@ -17,7 +17,7 @@
 
 ## Definición de integral doble
 
-::: {.definition #unnamed-chunk-1}
+::: {.definition #integrales-dobles-1}
 Si $f$ esta definida en una región cerrada y acotada $D$ del plano $XY$, entonces la integral doble de f sobre $D$ esta dada por[Tomado de [@larson2006calculo] pág $994$]
 :::
 
@@ -74,7 +74,7 @@ Esta es una aplicación para generar un sólido en 3D, el Autor:John Jairo Estra
 </div>
 
 
-::: {.definition #unnamed-chunk-2}
+::: {.definition #integrales-dobles-2}
 Si $f$  es integrable sobre una región $D$ del plano $XY$ y $f(x,y) \geq 0$ para todo $(x,y) \in D$, entonces el volumen de la región sólida que se encuentra sobre $D$ y bajo la gráfica de $f$ se define como:
 
 Si 
@@ -97,7 +97,7 @@ donde $D=[a,b]\times [c,d]$
 
 
 
-::: {.theorem #unnamed-chunk-3}
+::: {.theorem #integrales-dobles-3}
 Sean $f$ y $g$ continuas en una región cerrada y acotada $D$ del plano $XY$, y sea $c$ una constante. Cada una de las siguientes afirmaciones es verdadera: [Tomado de [@larson2006calculo] pág $994$]
 :::
 
@@ -130,7 +130,7 @@ Sean $f$ y $g$ continuas en una región cerrada y acotada $D$ del plano $XY$, y 
 
 
 
-::: {.example #unnamed-chunk-4}
+::: {.example #integrales-dobles-4}
 Sea $D$ el rectángulo definido como $\left[0,1\right] \times \left[-3,3\right]$ y $f(x,y)=\dfrac{xy^2}{x^2+1}$ una función integrable en $D$. Obtener usando geogebra el volumén limitado arriba por $f$, y abajo por el rectángulo $D$. Observe que $f(x,y) \geq 0$ para todo $(x,y) \in D$   [Tomado de [@larson2006calculo] pág $994$]
 :::
 
@@ -162,7 +162,7 @@ Esta es una aplicación que genera un sólido y proporciona su volumen, inicialm
 
 ## Ejercicio integral doble
 
-::: {.exercise #unnamed-chunk-5}
+::: {.exercise #integrales-dobles-5}
 Sea $D$ el rectángulo definido como $\left[0,1\right] \times \left[0,1\right]$ y $f(x,y)=1-\dfrac{1}{2}x^2-\dfrac{1}{2}y^2$ una función integrable en $D$. Además
 $$
 \left[0,1\right] \times \left[0,1\right]  \ \ \ \text{significa que:}  \ \ \  0\leq x \leq 1 \ \ \text{y} \ \ 0\leq y \leq 1
@@ -208,7 +208,7 @@ El ejercicio se puede ver solucionado en [@larson2006calculo] pág $996$]
 
 
 
-::: {.theorem #unnamed-chunk-6}
+::: {.theorem #integrales-dobles-6}
 Supongamos que $f(x,y)$ es continuas en una región cerrada y acotada $D$ del plano $XY$. Si $D$ es una región verticalmente simple, entonces $D$ se puede describir en términos de desigualdades de la forma:
 
 $$
@@ -230,7 +230,7 @@ $$
 
 <br></br>
 
-::: {.theorem #unnamed-chunk-7}
+::: {.theorem #integrales-dobles-7}
 Supongamos que $f(x,y)$ es continuas en una región cerrada y acotada $D$ del plano $XY$. Si $D$ es una región verticalmente simple, entonces $D$ se puede describir en términos de desigualdades de la forma:
 
 $$
@@ -261,7 +261,7 @@ $$
 
 ## Ejercicio integral doble
 
-::: {.exercise #unnamed-chunk-8}
+::: {.exercise #integrales-dobles-8}
 Sea $D$ la región no rectángular definida como:
   
 $$  
@@ -307,7 +307,7 @@ Está es una aplicación de geogebra que realizó John Jairo Estrada (https://ww
 
 ## Ejercicio integral doble
 
-::: {.exercise #unnamed-chunk-9}
+::: {.exercise #integrales-dobles-9}
 Determinar el área usando integrales dobles para la región $D$ limitada por las curvas $x=-2$, $x=2$, $y=-x^2+2x$, y $y=3x^3-x^2-10x$. [Tomado de [@larson2006calculo] pág $997$]
 :::
 
@@ -400,7 +400,7 @@ Está es una aplicación de geogebra que realizó John Jairo Estrada (https://ww
 
 ## Ejercicio integral doble
 
-::: {.exercise #unnamed-chunk-10}
+::: {.exercise #integrales-dobles-10}
 Obtener la gráfica del sólido generado en el primer octante, por la intersección de las superficies en el espacio $XYZ$:
 
 \begin{equation}
